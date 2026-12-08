@@ -13,7 +13,7 @@
 
 <img src="./assets/head-about.png" alt="About me" width="100%">
 
-I'm an **Informatics Management graduate** (D3, Universitas Syiah Kuala) from Banda Aceh, Indonesia. I design interfaces in Figma and build them for the web — Laravel apps with MySQL, and fast static sites in HTML, CSS and JavaScript.
+I'm an **Informatics Management graduate** (D3, Universitas Syiah Kuala) from Banda Aceh, Indonesia. I design interfaces in Figma and build them for the web — Laravel apps with MySQL or SQLite, and fast static sites in HTML, CSS and JavaScript.
 
 - 🎓 **Final project — TIKETIN:** QR-code e-tickets signed with RSA (SHA-256), verified at the gate, with Midtrans sandbox payments. Laravel · MySQL.
 - 🛠️ **Internship — Kejaksaan Tinggi Aceh:** IT support on Windows and macOS, and a Figma redesign of an internal correspondence system.
@@ -49,6 +49,7 @@ I'm an **Informatics Management graduate** (D3, Universitas Syiah Kuala) from Ba
 </td></tr>
 <tr><td><b>Database</b></td><td>
 <img src="./assets/badges/mysql-4479a1-ftb.svg" alt="MySQL">
+<img src="./assets/badges/sqlite-003b57-ftb.svg" alt="SQLite">
 <img src="./assets/badges/xampp-fb7a24-ftb.svg" alt="XAMPP">
 <img src="./assets/badges/erd-30363d-ftb.svg" alt="ERD">
 </td></tr>
@@ -150,6 +151,107 @@ I'm an **Informatics Management graduate** (D3, Universitas Syiah Kuala) from Ba
 </table>
 
 <sub>Also: <a href="https://github.com/rizkan-jpeg/arsipku"><b>ArsipKu</b></a> — correspondence register with search, CSV export and status workflow (<a href="https://rizkan-jpeg.github.io/arsipku/">live demo</a>). All projects above are personal concept projects with fictional brands and sample data, built with AI-assisted development.</sub>
+
+<br><br>
+
+<img src="./assets/head-laravel.png" alt="Laravel app series" width="100%">
+
+<sub>Ten business apps built on one shared Laravel 12 starter kit (Blade, Tailwind CSS, SQLite): each has a public site, role-based admin panel, seeded demo data, feature tests and a README with setup steps.</sub>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/rizkan-jpeg/creativehub"><img src="./assets/thumb-creativehub.jpg" alt="CreativeHub, landing page and admin dashboard screenshots"></a>
+<h3>CreativeHub</h3>
+<img src="./assets/badges/complete-2ea043-fs.svg" alt="Complete"> <img src="./assets/badges/demo-project-8957e5-fs.svg" alt="Demo project"> <img src="./assets/badges/tests-13-2ea043-fs.svg" alt="13 feature tests"><br>
+<sub>Agency project management: project board, clients, team tasks and a lead dashboard.</sub><br><br>
+<img src="./assets/badges/laravel-ff2d20-fs.svg" alt="Laravel"> <img src="./assets/badges/sqlite-003b57-fs.svg" alt="SQLite"> <img src="./assets/badges/tailwind-06b6d4-fs.svg" alt="Tailwind CSS"><br><br>
+<a href="https://github.com/rizkan-jpeg/creativehub"><img src="./assets/badges/repository-181717-ftb.svg" alt="Repository"></a> <img src="./assets/badges/runs-locally-30363d-ftb.svg" alt="Runs locally">
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/rizkan-jpeg/techdesk"><img src="./assets/thumb-techdesk.jpg" alt="TechDesk, landing page and admin dashboard screenshots"></a>
+<h3>TechDesk</h3>
+<img src="./assets/badges/complete-2ea043-fs.svg" alt="Complete"> <img src="./assets/badges/demo-project-8957e5-fs.svg" alt="Demo project"> <img src="./assets/badges/tests-14-2ea043-fs.svg" alt="14 feature tests"><br>
+<sub>IT helpdesk: ticket queue with priority SLA, assignment, comments and status history.</sub><br><br>
+<img src="./assets/badges/laravel-ff2d20-fs.svg" alt="Laravel"> <img src="./assets/badges/sqlite-003b57-fs.svg" alt="SQLite"> <img src="./assets/badges/tailwind-06b6d4-fs.svg" alt="Tailwind CSS"><br><br>
+<a href="https://github.com/rizkan-jpeg/techdesk"><img src="./assets/badges/repository-181717-ftb.svg" alt="Repository"></a> <img src="./assets/badges/runs-locally-30363d-ftb.svg" alt="Runs locally">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/rizkan-jpeg/hireflow"><img src="./assets/thumb-hireflow.jpg" alt="HireFlow, landing page and admin dashboard screenshots"></a>
+<h3>HireFlow</h3>
+<img src="./assets/badges/complete-2ea043-fs.svg" alt="Complete"> <img src="./assets/badges/demo-project-8957e5-fs.svg" alt="Demo project"> <img src="./assets/badges/tests-14-2ea043-fs.svg" alt="14 feature tests"><br>
+<sub>Careers portal with applicant tracking: job listings, applications and a hiring pipeline.</sub><br><br>
+<img src="./assets/badges/laravel-ff2d20-fs.svg" alt="Laravel"> <img src="./assets/badges/sqlite-003b57-fs.svg" alt="SQLite"> <img src="./assets/badges/tailwind-06b6d4-fs.svg" alt="Tailwind CSS"><br><br>
+<a href="https://github.com/rizkan-jpeg/hireflow"><img src="./assets/badges/repository-181717-ftb.svg" alt="Repository"></a> <img src="./assets/badges/runs-locally-30363d-ftb.svg" alt="Runs locally">
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/rizkan-jpeg/eventora"><img src="./assets/thumb-eventora.jpg" alt="Eventora, landing page and admin dashboard screenshots"></a>
+<h3>Eventora</h3>
+<img src="./assets/badges/complete-2ea043-fs.svg" alt="Complete"> <img src="./assets/badges/demo-project-8957e5-fs.svg" alt="Demo project"> <img src="./assets/badges/tests-14-2ea043-fs.svg" alt="14 feature tests"><br>
+<sub>Event ticketing: ticket tiers, quota-safe orders, simulated payment and gate check-in.</sub><br><br>
+<img src="./assets/badges/laravel-ff2d20-fs.svg" alt="Laravel"> <img src="./assets/badges/sqlite-003b57-fs.svg" alt="SQLite"> <img src="./assets/badges/tailwind-06b6d4-fs.svg" alt="Tailwind CSS"><br><br>
+<a href="https://github.com/rizkan-jpeg/eventora"><img src="./assets/badges/repository-181717-ftb.svg" alt="Repository"></a> <img src="./assets/badges/runs-locally-30363d-ftb.svg" alt="Runs locally">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/rizkan-jpeg/dineflow"><img src="./assets/thumb-dineflow.jpg" alt="DineFlow, landing page and admin dashboard screenshots"></a>
+<h3>DineFlow</h3>
+<img src="./assets/badges/complete-2ea043-fs.svg" alt="Complete"> <img src="./assets/badges/demo-project-8957e5-fs.svg" alt="Demo project"> <img src="./assets/badges/tests-15-2ea043-fs.svg" alt="15 feature tests"><br>
+<sub>Restaurant reservations and ordering: table assignment, cart and a kitchen board.</sub><br><br>
+<img src="./assets/badges/laravel-ff2d20-fs.svg" alt="Laravel"> <img src="./assets/badges/sqlite-003b57-fs.svg" alt="SQLite"> <img src="./assets/badges/tailwind-06b6d4-fs.svg" alt="Tailwind CSS"><br><br>
+<a href="https://github.com/rizkan-jpeg/dineflow"><img src="./assets/badges/repository-181717-ftb.svg" alt="Repository"></a> <img src="./assets/badges/runs-locally-30363d-ftb.svg" alt="Runs locally">
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/rizkan-jpeg/stockly"><img src="./assets/thumb-stockly.jpg" alt="Stockly, landing page and admin dashboard screenshots"></a>
+<h3>Stockly</h3>
+<img src="./assets/badges/complete-2ea043-fs.svg" alt="Complete"> <img src="./assets/badges/demo-project-8957e5-fs.svg" alt="Demo project"> <img src="./assets/badges/tests-14-2ea043-fs.svg" alt="14 feature tests"><br>
+<sub>Warehouse inventory: stock ledger that never goes negative, stock opname and purchase orders.</sub><br><br>
+<img src="./assets/badges/laravel-ff2d20-fs.svg" alt="Laravel"> <img src="./assets/badges/sqlite-003b57-fs.svg" alt="SQLite"> <img src="./assets/badges/tailwind-06b6d4-fs.svg" alt="Tailwind CSS"><br><br>
+<a href="https://github.com/rizkan-jpeg/stockly"><img src="./assets/badges/repository-181717-ftb.svg" alt="Repository"></a> <img src="./assets/badges/runs-locally-30363d-ftb.svg" alt="Runs locally">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/rizkan-jpeg/propertigo"><img src="./assets/thumb-propertigo.jpg" alt="PropertiGo, landing page and admin dashboard screenshots"></a>
+<h3>PropertiGo</h3>
+<img src="./assets/badges/complete-2ea043-fs.svg" alt="Complete"> <img src="./assets/badges/demo-project-8957e5-fs.svg" alt="Demo project"> <img src="./assets/badges/tests-14-2ea043-fs.svg" alt="14 feature tests"><br>
+<sub>Property listings: filters, favorites, KPR simulator and conflict-free viewing slots.</sub><br><br>
+<img src="./assets/badges/laravel-ff2d20-fs.svg" alt="Laravel"> <img src="./assets/badges/sqlite-003b57-fs.svg" alt="SQLite"> <img src="./assets/badges/tailwind-06b6d4-fs.svg" alt="Tailwind CSS"><br><br>
+<a href="https://github.com/rizkan-jpeg/propertigo"><img src="./assets/badges/repository-181717-ftb.svg" alt="Repository"></a> <img src="./assets/badges/runs-locally-30363d-ftb.svg" alt="Runs locally">
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/rizkan-jpeg/framestudio"><img src="./assets/thumb-framestudio.jpg" alt="FrameStudio, landing page and admin dashboard screenshots"></a>
+<h3>FrameStudio</h3>
+<img src="./assets/badges/complete-2ea043-fs.svg" alt="Complete"> <img src="./assets/badges/demo-project-8957e5-fs.svg" alt="Demo project"> <img src="./assets/badges/tests-14-2ea043-fs.svg" alt="14 feature tests"><br>
+<sub>Photography booking: packages, photographer availability with overlap checks, simulated deposit.</sub><br><br>
+<img src="./assets/badges/laravel-ff2d20-fs.svg" alt="Laravel"> <img src="./assets/badges/sqlite-003b57-fs.svg" alt="SQLite"> <img src="./assets/badges/tailwind-06b6d4-fs.svg" alt="Tailwind CSS"><br><br>
+<a href="https://github.com/rizkan-jpeg/framestudio"><img src="./assets/badges/repository-181717-ftb.svg" alt="Repository"></a> <img src="./assets/badges/runs-locally-30363d-ftb.svg" alt="Runs locally">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/rizkan-jpeg/peopleflow"><img src="./assets/thumb-peopleflow.jpg" alt="PeopleFlow, landing page and admin dashboard screenshots"></a>
+<h3>PeopleFlow</h3>
+<img src="./assets/badges/complete-2ea043-fs.svg" alt="Complete"> <img src="./assets/badges/demo-project-8957e5-fs.svg" alt="Demo project"> <img src="./assets/badges/tests-13-2ea043-fs.svg" alt="13 feature tests"><br>
+<sub>Attendance and leave: clock in/out, leave quota, monthly recap and CSV export.</sub><br><br>
+<img src="./assets/badges/laravel-ff2d20-fs.svg" alt="Laravel"> <img src="./assets/badges/sqlite-003b57-fs.svg" alt="SQLite"> <img src="./assets/badges/tailwind-06b6d4-fs.svg" alt="Tailwind CSS"><br><br>
+<a href="https://github.com/rizkan-jpeg/peopleflow"><img src="./assets/badges/repository-181717-ftb.svg" alt="Repository"></a> <img src="./assets/badges/runs-locally-30363d-ftb.svg" alt="Runs locally">
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/rizkan-jpeg/skillora"><img src="./assets/thumb-skillora.jpg" alt="Skillora, landing page and admin dashboard screenshots"></a>
+<h3>Skillora</h3>
+<img src="./assets/badges/complete-2ea043-fs.svg" alt="Complete"> <img src="./assets/badges/demo-project-8957e5-fs.svg" alt="Demo project"> <img src="./assets/badges/tests-14-2ea043-fs.svg" alt="14 feature tests"><br>
+<sub>Online courses: lesson progress, final quiz with pass score and verifiable certificates.</sub><br><br>
+<img src="./assets/badges/laravel-ff2d20-fs.svg" alt="Laravel"> <img src="./assets/badges/sqlite-003b57-fs.svg" alt="SQLite"> <img src="./assets/badges/tailwind-06b6d4-fs.svg" alt="Tailwind CSS"><br><br>
+<a href="https://github.com/rizkan-jpeg/skillora"><img src="./assets/badges/repository-181717-ftb.svg" alt="Repository"></a> <img src="./assets/badges/runs-locally-30363d-ftb.svg" alt="Runs locally">
+</td>
+</tr>
+</table>
+
+<sub>These are demo projects, not client work: brands and data are fictional, payments are simulated, and they run locally (no live deployment). Built with AI-assisted development; each app's README describes what was assisted.</sub>
 
 <br><br>
 
