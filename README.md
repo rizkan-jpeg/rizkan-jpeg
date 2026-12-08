@@ -1,162 +1,73 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
+  <img alt="Rizkan Aziz — Technology Meets Creativity. Web Development · UI/UX Design · Digital Marketing" src="./banner-light.svg">
+</picture>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=rizkan-jpeg&label=Profile%20Views&color=00FF00&style=flat-square)](https://github.com/rizkan-jpeg)
+### Hi, I'm Rizkan.
 
-# Rizkan Aziz
+I hold a D3 in **Manajemen Informatika** (Information Management) from Universitas Syiah Kuala and I'm based in Banda Aceh, Indonesia. I work in marketing and content creation, and I build web applications on the side. I design an interface first, then build it so it works for the people who use it.
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=30&duration=2500&pause=800&color=58A6FF&center=true&vCenter=true&width=900&height=50&lines=Software+Engineer+%7C+UI%2FUX+Designer;Full-Stack+Developer;Designing+Experiences%2C+Engineering+Solutions)](https://git.io/typing-svg)
+**Web Development** · **UI/UX Design** · **IT Support** · **Digital Marketing** · **Content Creation**
 
-<img src="https://raw.githubusercontent.com/rizkan-jpeg/rizkan-jpeg/output/github-snake-dark.svg" alt="snake animation" />
+<p>
+  <img src="https://skillicons.dev/icons?i=laravel,php,mysql,html,css,js,tailwind,bootstrap,figma,git,vscode,python&perline=12" alt="Laravel, PHP, MySQL, HTML, CSS, JavaScript, Tailwind CSS, Bootstrap, Figma, Git, VS Code, Python" height="40">
+</p>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+---
 
-</div>
+#### Featured projects
 
-```python
-class RizkanAziz:
-    def __init__(self):
-        self.name = "Rizkan Aziz"
-        self.role = ["Software Engineer", "Full-Stack Developer", "UI/UX Designer"]
-        self.location = "Banda Aceh, Indonesia"
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/nuvora.png" alt="NUVORA Commerce screenshot"><br>
+<b><a href="https://github.com/rizkan-jpeg/nuvora-commerce">NUVORA Commerce</a></b><br>
+<sub>Concept e-commerce store + admin: catalog, bag, promos, simulated checkout, inventory, reports.<br><code>Laravel · MySQL · Tailwind</code></sub>
+</td><td width="50%" valign="top">
+<img src="./assets/nexora.png" alt="NEXORA screenshot"><br>
+<b><a href="https://github.com/rizkan-jpeg/nexora-corporate">NEXORA</a></b> · <sub><a href="https://rizkan-jpeg.github.io/nexora-corporate/">Live demo</a></sub><br>
+<sub>Company profile for a fictional engineering firm: editorial design, project gallery, enquiry form.<br><code>HTML · CSS · JavaScript</code></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/explore-aceh.png" alt="Explore Aceh screenshot"><br>
+<b><a href="https://github.com/rizkan-jpeg/explore-aceh">Explore Aceh</a></b> · <sub><a href="https://rizkan-jpeg.github.io/explore-aceh/">Live demo</a></sub><br>
+<sub>Travel guide for Aceh: live search, destination details, food, gallery, saved trip list.<br><code>HTML · CSS · JavaScript</code></sub>
+</td><td width="50%" valign="top">
+<img src="./assets/aruna.png" alt="Aruna Hotel screenshot"><br>
+<b><a href="https://github.com/rizkan-jpeg/aruna-hotel">Aruna Hotel</a></b> · <sub><a href="https://rizkan-jpeg.github.io/aruna-hotel/">Live demo</a></sub><br>
+<sub>Hotel website with availability search, price summary and overlap-safe simulated reservations.<br><code>HTML · CSS · JavaScript</code></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/gampong.png" alt="Gampong Digital screenshot"><br>
+<b><a href="https://github.com/rizkan-jpeg/gampong-digital">Gampong Digital</a></b> · <sub><a href="https://rizkan-jpeg.github.io/gampong-digital/">Live demo</a></sub><br>
+<sub>Village information portal (fictional village): statistics, news, UMKM, letter requests.<br><code>HTML · CSS · JavaScript</code></sub>
+</td><td width="50%" valign="top">
+<img src="./assets/marketflow.png" alt="MarketFlow screenshot"><br>
+<b><a href="https://github.com/rizkan-jpeg/marketflow">MarketFlow</a></b> · <sub><a href="https://rizkan-jpeg.github.io/marketflow/">Live demo</a></sub><br>
+<sub>Marketing dashboard: KPIs, Chart.js charts, campaigns and a content calendar.<br><code>JavaScript · Chart.js</code></sub>
+</td>
+</tr>
+<tr>
+<td valign="top"><b>TIKETIN</b><br><sub>My final project: QR-code e-tickets for events, signed with RSA (SHA-256) and verified at the gate. Midtrans sandbox payments.<br><code>Laravel · MySQL · Bootstrap</code></sub></td>
+<td valign="top"><b><a href="https://github.com/rizkan-jpeg/arsipku">ArsipKu</a></b> · <sub><a href="https://rizkan-jpeg.github.io/arsipku/">Live demo</a></sub><br><sub>Correspondence register: incoming/outgoing letters, search, CSV export, status workflow.<br><code>HTML · CSS · JavaScript</code></sub></td>
+</tr>
+</table>
 
-    def tech(self):
-        return {
-            "languages": ["JavaScript", "C++", "Python", "PHP"],
-            "frontend": ["React", "Vue.js", "Tailwind CSS", "HTML5", "CSS3"],
-            "backend": ["Node.js", "Rivest–Shamir–Adleman", "Laravel", "FastAPI", "REST API", 'Midtrans"],
-            "database": ["MySQL", "MongoDB", "Firebase"],
-            "design": ["Figma", "Affinity", "Canva", "Prototyping", "Adobe Illustrator"],
-            "tools": ["Git", "VS Code"],
-        }
+<sub>Portfolio projects are personal concept projects with fictional brands and data, built with AI-assisted development. Each README says what was built and how.</sub>
 
-me = RizkanAziz()
-```
+---
 
-```
-Software Engineer and UI/UX Designer who bridges design and code. I design
-intuitive interfaces in Figma and turn them into fast, scalable full-stack
-applications — from user research and prototyping to APIs and deployment.
-```
+#### Experience
 
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-</div>
+- **Marketing & Content Creator**, Nas And Sons Group · 2026–present
+- **IT Support & UI/UX Intern**, Kejaksaan Tinggi Aceh · 2025
+- **Head of Communication & Information**, Information Management Student Association, FMIPA USK
 
-## Tech Stack
+#### Contact
 
-<div align="center">
+[LinkedIn](https://www.linkedin.com/in/rizkanaziz) · [Email](mailto:rizkanaziz1@gmail.com)
 
-[![](https://skillicons.dev/icons?i=html,css,js,cpp,python,php,java,c)](https://skillicons.dev)  
-[![](https://skillicons.dev/icons?i=react,vue,tailwind,bootstrap,vite)](https://skillicons.dev)  
-[![](https://skillicons.dev/icons?i=nodejs,laravel,fastapi)](https://skillicons.dev)  
-[![](https://skillicons.dev/icons?i=mysql,mongodb,firebase)](https://skillicons.dev)  
-[![](https://skillicons.dev/icons?i=figma,ai,git,github,vscode)](https://skillicons.dev)  
-
-</div>
-
-## Focus Areas
-
-```mermaid
-graph LR
-    A["Software Engineering"] --> B["Full-Stack Web Apps"]
-    A --> C["API Design & Architecture"]
-    A --> D["Database & Deployment"]
-
-    E["UI/UX Design"] --> F["User Research"]
-    E --> G["Wireframe & Prototype"]
-    E --> H["Design System"]
-
-    B --> I["Polished<br/>Products"]
-    C --> I
-    D --> I
-    F --> I
-    G --> I
-    H --> I
-
-    style A fill:#0D1117,stroke:#58A6FF,color:#58A6FF
-    style E fill:#0D1117,stroke:#FF6B35,color:#FF6B35
-    style I fill:#0D1117,stroke:#00FF00,color:#00FF00
-```
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-</div>
-
-## Experience
-
-### 2026
-
-**Tim Dokumentasi & Video Editor — Lingkaran Kreatif**
-- Melakukan dokumentasi foto dan video selama kegiatan event.
-- Mengambil footage untuk kebutuhan konten dan publikasi media sosial.
-- Melakukan editing video untuk kebutuhan dokumentasi dan promosi.
-- Membuat konten seperti event highlight, POV, dan behind the scenes.
-- Berkoordinasi dengan tim selama proses dokumentasi dan produksi konten.
-
-**Videografer Freelance — Produksi Konten Pariwisata Aceh**
-- Melakukan pengambilan video untuk kebutuhan konten pariwisata.
-- Mengambil footage di berbagai lokasi wisata di Banda Aceh.
-- Menyesuaikan pengambilan gambar dengan konsep dan kebutuhan konten.
-- Terlibat dalam proses produksi dan penyusunan materi video.
-
-**Tim Produksi Video / Videografer Freelance — FLS2N**
-- Terlibat dalam produksi video untuk kebutuhan lomba FLS2N.
-- Melakukan pengambilan gambar dan video sesuai konsep.
-- Membantu proses editing dan penyusunan video.
-- Berkoordinasi dengan tim selama proses produksi.
-
-**Tim Fotografi Produksi — Galeri 88 Solidwood, Banda Aceh**
-- Mendokumentasikan proses pembuatan meja dan produk berbahan kayu.
-- Mengambil foto pada berbagai tahapan proses produksi.
-- Mengatur komposisi dan sudut pengambilan gambar.
-- Menghasilkan materi visual untuk dokumentasi dan publikasi.
-
-**Student Internship — Kejaksaan Tinggi Aceh**
-- Membantu tugas administrasi dan pengelolaan dokumen.
-- Mengembangkan website surat-menyurat untuk bidang Pengamanan Pembangunan Strategis (PPS).
-- Membantu pengelolaan data dan surat secara digital.
-- Mendukung digitalisasi proses administrasi melalui sistem berbasis website.
-
-## Organizational Experience
-
-**Himpunan Mahasiswa Manajemen Informatika**
-- Ketua Divisi Komunikasi dan Informasi (KOMINFO)
-
-**BEM Fakultas FMIPA**
-- Anggota Divisi Videografi
-
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-</div>
-
-## Open to Collaboration
-
-<div align="center">
-
-| ![](https://api.iconify.design/mdi/code-braces-box.svg?color=white) **Web Development**<br/>Full-Stack Applications<br/>Landing Page & Company Profile<br/>Dashboard & Admin Panel | ![](https://api.iconify.design/mdi/palette.svg?color=white) **UI/UX Design**<br/>Wireframe & Prototype<br/>Mobile & Web Interface<br/>Design System | ![](https://api.iconify.design/mdi/server.svg?color=white) **Backend & API**<br/>REST API<br/>Database Design<br/>Authentication & Deployment | ![](https://api.iconify.design/mdi/open-source-initiative.svg?color=white) **Open Source**<br/>Community Projects<br/>Code Review<br/>Developer Tooling |
-| :---: | :---: | :---: | :---: |
-
-</div>
-
-<div align="center">
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
-*"Good design is how it looks and feels — great engineering is how it works."*
-
-<!-- Ganti semua link di bawah dengan milik kamu -->
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/rizkan.az)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/6285243588585)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rizkanaziz1@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rizkan-aziz-02a284380)
-
-</div>
-<div data-importer="stats" align="center">
-  <img src="https://streak-stats.demolab.com?user=rizkan-jpeg&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-
-###
-
-<div data-importer="border">
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&text=Thanks%20For%20Visiting!&fontSize=39&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&animation=fadeIn&descSize=20&descAlign=50&descAlignY=50&theme=tokyonight"  />
-</div>
-
-###
