@@ -13,7 +13,7 @@
 
 <img src="./assets/head-about.png" alt="About me" width="100%">
 
-I'm an **Informatics Management graduate** (D3, Universitas Syiah Kuala) from Banda Aceh, Indonesia. I design interfaces in Figma and build them for the web — Laravel apps with MySQL or SQLite, and fast static sites in HTML, CSS and JavaScript.
+I'm an **Informatics Management graduate** (Universitas Syiah Kuala) from Banda Aceh, Indonesia. I design interfaces in Figma and build them for the web — Laravel apps with MySQL or SQLite, and fast static sites in HTML, CSS and JavaScript.
 
 - 🎓 **Final project — TIKETIN:** QR-code e-tickets signed with RSA (SHA-256), verified at the gate, with Midtrans sandbox payments. Laravel · MySQL.
 - 🛠️ **Internship — Kejaksaan Tinggi Aceh:** IT support on Windows and macOS, and a Figma redesign of an internal correspondence system.
